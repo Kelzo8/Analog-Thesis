@@ -48,3 +48,8 @@ The project will use the Franka-based robotic platform available through the Ana
 - Use simulation for development and physical-robot trials for validation.
 - Confirm the exact sensors, action format, demonstration method, object set, and trial counts after platform access.
 - Keep advanced fusion methods as optional extensions.
+
+## Weekly Update — 1/12/26
+
+- Submitted the interim report, covering the research question, literature review, proposed methodology, evaluation plan, and risks.
+- The next project phase is to confirm platform and sensor access, then build the recording pipeline and run pilot recordings to check data synchronisation.

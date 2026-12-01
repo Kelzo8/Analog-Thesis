@@ -6,6 +6,7 @@
 | Confirm meeting schedule | October 2026 | Complete | Tuesday Meetings |
 | Initial literature review | November 2026 | Complete | Initial review completed for the interim report |
 | Confirm task and success criteria | November 2026 | Complete | Grasp-and-transport task and proposed success/failure criteria documented |
+| Submit interim report | November 2026 | Complete | Interim report submitted |
 | Implement data pipeline | November 2026 | Not started | Record and align vision, tactile, and robot-state data |
 | Collect pilot recordings | November 2026 | Not started | Check sensor synchronisation |
 | Collect demonstrations | December 2026–January 2027 | Not started | Include varied objects and grasp conditions |
@@ -42,3 +43,9 @@
 - Planned comparisons of task success, robustness to occlusion and contact changes, and inference cost.
 - No implementation or experimental results yet, development and hardware access are still being established.
 - Next: confirm the available tools and sensor interfaces, then build the recording pipeline and collect pilot episodes to check synchronisation.
+
+### 1/12/26 — Weekly update
+
+- Submitted the interim report.
+- The report documented the literature review, research question, proposed methodology, evaluation plan, and project risks.
+- Next: confirm access to the robot platform, tools, and sensor interfaces, then begin the data-recording pipeline and pilot recordings.
